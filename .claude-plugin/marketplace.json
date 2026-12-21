@@ -1,0 +1,12 @@
+{
+  "name": "claude-red",
+  "description": "Marketplace distributing the claude-red offensive-security skill plugin for Claude Code (authorized security testing, CTF, research).",
+  "owner": { "name": "taiga-shiokawa", "url": "https://github.com/taiga-shiokawa" },
+  "plugins": [
+    {
+      "name": "snailsploit-red",
+      "source": "./plugins/snailsploit-red",
+      "description": "Offensive-security SKILL.md methodology library (SnailSploit/claude-red), 79 skills."
+    }
+  ]
+}

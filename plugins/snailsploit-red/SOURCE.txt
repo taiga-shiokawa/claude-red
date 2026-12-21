@@ -1,0 +1,9 @@
+Upstream: https://github.com/SnailSploit/claude-red
+License: MIT (see LICENSE)
+Imported: 2026-12-21
+Imported commit: 6196ba7464662de34e8744d359f175d1a7bca530 (2026-11-17)
+Changes from upstream: none (content copied verbatim; upstream .git and .github/ omitted).
+Nature: documentation-only offensive-security SKILL.md methodology files. No install
+step executes code or network calls (install.sh only copies files; the Python scripts
+under the repo root / tools/ are build-time index generators and are not run on install).
+To update: re-read the upstream diff, then re-copy Skills/ into this folder.

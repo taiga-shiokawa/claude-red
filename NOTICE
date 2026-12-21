@@ -1,0 +1,19 @@
+claude-red (plugin repackaging)
+================================
+
+This repository repackages the offensive-security skill library
+"claude-red" by SnailSploit / Kai Aizen as a Claude Code plugin.
+
+Upstream project : https://github.com/SnailSploit/claude-red
+Upstream license : MIT (Copyright (c) 2024-2025 SnailSploit / Kai Aizen) — see LICENSE
+Upstream commit  : 6196ba7464662de34e8744d359f175d1a7bca530 (2026-11-17)
+
+Repackaged by    : taiga-shiokawa
+What changed     : No skill content was modified. The SKILL.md files were
+                   flattened from Skills/<category>/<name>/SKILL.md into the
+                   Claude Code plugin layout plugins/snailsploit-red/skills/<name>/SKILL.md,
+                   and plugin.json / marketplace.json were added. The upstream
+                   .git and .github/ were not included.
+
+All skill content remains under the upstream MIT license. This NOTICE and the
+LICENSE file must be retained in redistributions.

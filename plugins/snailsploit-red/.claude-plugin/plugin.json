@@ -1,0 +1,8 @@
+{
+  "name": "snailsploit-red",
+  "version": "1.0.0",
+  "description": "Offensive-security SKILL.md methodology library (SnailSploit/claude-red). For authorized pentesting, bug bounty, CTF, and security research. 79 skills across web, AD, wireless, cloud, exploit-dev, and more.",
+  "author": { "name": "SnailSploit (upstream); packaged locally by taiga-shiokawa" },
+  "homepage": "https://github.com/SnailSploit/claude-red",
+  "license": "MIT"
+}
